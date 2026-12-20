@@ -1,0 +1,4 @@
+oauth_config.php
+/uploads/*
+!/uploads/index.html
+!/uploads/.htaccess
