@@ -1,0 +1,8 @@
+Options -Indexes
+<FilesMatch "^(config\.php|oauth_config\.php|oauth_lib\.php|app\.php)$">
+    Require all denied
+</FilesMatch>
+
+<FilesMatch "^(oauth_config\.sample\.php)$">
+Require all denied
+</FilesMatch>
